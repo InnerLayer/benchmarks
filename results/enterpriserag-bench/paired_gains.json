@@ -1,0 +1,170 @@
+[
+  {
+    "modell": "Claude Haiku 5.5",
+    "ohne": "claude-haiku-5-5-grep",
+    "mit": "claude-haiku-5-5-innerlayer-v3",
+    "stand": "fest",
+    "alle": {
+      "n": 500,
+      "gewinn": 30.8,
+      "ki95": [
+        26.0,
+        35.6
+      ],
+      "besser": 203,
+      "gleich": 262,
+      "schlechter": 35
+    },
+    "test": {
+      "n": 282,
+      "gewinn": 32.2,
+      "ki95": [
+        25.6,
+        38.9
+      ],
+      "besser": 123,
+      "gleich": 135,
+      "schlechter": 24
+    }
+  },
+  {
+    "modell": "Claude Sonnet 5.5",
+    "ohne": "claude-sonnet-5-5-grep",
+    "mit": "claude-sonnet-5-5-innerlayer-v3",
+    "stand": "fest",
+    "alle": {
+      "n": 500,
+      "gewinn": 27.4,
+      "ki95": [
+        23.0,
+        31.9
+      ],
+      "besser": 174,
+      "gleich": 298,
+      "schlechter": 28
+    },
+    "test": {
+      "n": 282,
+      "gewinn": 24.6,
+      "ki95": [
+        18.4,
+        30.7
+      ],
+      "besser": 94,
+      "gleich": 170,
+      "schlechter": 18
+    }
+  },
+  {
+    "modell": "Claude Opus 5.5",
+    "ohne": "claude-opus-5-5-grep",
+    "mit": "claude-opus-5-5-innerlayer-v3",
+    "stand": "fest",
+    "alle": {
+      "n": 495,
+      "gewinn": 24.5,
+      "ki95": [
+        20.2,
+        28.7
+      ],
+      "besser": 162,
+      "gleich": 306,
+      "schlechter": 27
+    },
+    "test": {
+      "n": 280,
+      "gewinn": 24.5,
+      "ki95": [
+        18.6,
+        30.6
+      ],
+      "besser": 93,
+      "gleich": 170,
+      "schlechter": 17
+    }
+  },
+  {
+    "modell": "Claude Fable 5.2",
+    "ohne": "claude-fable-5-2-grep",
+    "mit": "claude-fable-5-2-innerlayer-v3",
+    "stand": "fest",
+    "alle": {
+      "n": 490,
+      "gewinn": 21.0,
+      "ki95": [
+        16.6,
+        25.3
+      ],
+      "besser": 146,
+      "gleich": 315,
+      "schlechter": 29
+    },
+    "test": {
+      "n": 275,
+      "gewinn": 20.2,
+      "ki95": [
+        14.3,
+        26.1
+      ],
+      "besser": 83,
+      "gleich": 173,
+      "schlechter": 19
+    }
+  },
+  {
+    "modell": "GPT-6.2 Sol",
+    "ohne": "codex-gpt-6.2-sol-grep",
+    "mit": "codex-gpt-6.2-sol-innerlayer-v3",
+    "stand": "fest",
+    "alle": {
+      "n": 452,
+      "gewinn": 27.0,
+      "ki95": [
+        22.8,
+        31.5
+      ],
+      "besser": 165,
+      "gleich": 260,
+      "schlechter": 27
+    },
+    "test": {
+      "n": 255,
+      "gewinn": 28.6,
+      "ki95": [
+        22.6,
+        34.6
+      ],
+      "besser": 99,
+      "gleich": 136,
+      "schlechter": 20
+    }
+  },
+  {
+    "modell": "Copilot Studio GPT-6 Luna Think",
+    "ohne": "copilot-studio-gpt-6-luna-think-grep",
+    "mit": "copilot-studio-gpt-6-luna-think-innerlayer",
+    "stand": "fest",
+    "alle": {
+      "n": 50,
+      "gewinn": 24.9,
+      "ki95": [
+        12.6,
+        37.2
+      ],
+      "besser": 19,
+      "gleich": 27,
+      "schlechter": 4
+    },
+    "test": {
+      "n": 32,
+      "gewinn": 26.5,
+      "ki95": [
+        12.9,
+        41.0
+      ],
+      "besser": 13,
+      "gleich": 16,
+      "schlechter": 3
+    }
+  }
+]

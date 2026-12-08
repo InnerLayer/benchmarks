@@ -1,0 +1,242 @@
+{
+  "je_modell": [
+    {
+      "modell": "Claude Haiku",
+      "n": 500,
+      "ohne": {
+        "punkte": 49.6,
+        "usd_je_frage_unten": 0.0265,
+        "usd_je_frage_oben": 0.0981,
+        "usd_median_unten": 0.0178,
+        "usd_je_1000_fragen_oben": 98.12,
+        "punkte_je_dollar_oben": 505.7
+      },
+      "mit": {
+        "punkte": 80.5,
+        "usd_je_frage_unten": 0.0089,
+        "usd_je_frage_oben": 0.0129,
+        "usd_median_unten": 0.0066,
+        "usd_je_1000_fragen_oben": 12.85,
+        "punkte_je_dollar_oben": 6260.1
+      }
+    },
+    {
+      "modell": "Claude Sonnet",
+      "n": 500,
+      "ohne": {
+        "punkte": 57.7,
+        "usd_je_frage_unten": 0.2285,
+        "usd_je_frage_oben": 0.2285,
+        "usd_median_unten": 0.141,
+        "usd_je_1000_fragen_oben": 228.46,
+        "punkte_je_dollar_oben": 252.5
+      },
+      "mit": {
+        "punkte": 85.1,
+        "usd_je_frage_unten": 0.1065,
+        "usd_je_frage_oben": 0.1065,
+        "usd_median_unten": 0.0695,
+        "usd_je_1000_fragen_oben": 106.48,
+        "punkte_je_dollar_oben": 799.2
+      }
+    },
+    {
+      "modell": "Claude Opus",
+      "n": 495,
+      "ohne": {
+        "punkte": 65.3,
+        "usd_je_frage_unten": 0.7508,
+        "usd_je_frage_oben": 0.7508,
+        "usd_median_unten": 0.3712,
+        "usd_je_1000_fragen_oben": 750.78,
+        "punkte_je_dollar_oben": 87.0
+      },
+      "mit": {
+        "punkte": 89.8,
+        "usd_je_frage_unten": 0.2522,
+        "usd_je_frage_oben": 0.2522,
+        "usd_median_unten": 0.1534,
+        "usd_je_1000_fragen_oben": 252.22,
+        "punkte_je_dollar_oben": 356.1
+      }
+    },
+    {
+      "modell": "Claude Fable",
+      "n": 490,
+      "ohne": {
+        "punkte": 69.9,
+        "usd_je_frage_unten": 1.7087,
+        "usd_je_frage_oben": 1.7087,
+        "usd_median_unten": 0.8986,
+        "usd_je_1000_fragen_oben": 1708.67,
+        "punkte_je_dollar_oben": 40.9
+      },
+      "mit": {
+        "punkte": 90.9,
+        "usd_je_frage_unten": 0.6331,
+        "usd_je_frage_oben": 0.6331,
+        "usd_median_unten": 0.4009,
+        "usd_je_1000_fragen_oben": 633.1,
+        "punkte_je_dollar_oben": 143.6
+      }
+    }
+  ],
+  "vergleiche": [
+    {
+      "klein_mit": "Claude Haiku",
+      "gross_ohne": "Claude Fable",
+      "n": 490,
+      "klein": {
+        "punkte": 80.7,
+        "usd_je_frage_unten": 0.0089,
+        "usd_je_frage_oben": 0.0127,
+        "usd_median_unten": 0.0066,
+        "usd_je_1000_fragen_oben": 12.65,
+        "punkte_je_dollar_oben": 6375.7
+      },
+      "gross": {
+        "punkte": 69.9,
+        "usd_je_frage_unten": 1.7087,
+        "usd_je_frage_oben": 1.7087,
+        "usd_median_unten": 0.8986,
+        "usd_je_1000_fragen_oben": 1708.67,
+        "punkte_je_dollar_oben": 40.9
+      },
+      "gross_teurer_mindestens": 134.5
+    },
+    {
+      "klein_mit": "Claude Haiku",
+      "gross_ohne": "Claude Opus",
+      "n": 495,
+      "klein": {
+        "punkte": 80.9,
+        "usd_je_frage_unten": 0.0089,
+        "usd_je_frage_oben": 0.0129,
+        "usd_median_unten": 0.0065,
+        "usd_je_1000_fragen_oben": 12.85,
+        "punkte_je_dollar_oben": 6295.4
+      },
+      "gross": {
+        "punkte": 65.3,
+        "usd_je_frage_unten": 0.7508,
+        "usd_je_frage_oben": 0.7508,
+        "usd_median_unten": 0.3712,
+        "usd_je_1000_fragen_oben": 750.78,
+        "punkte_je_dollar_oben": 87.0
+      },
+      "gross_teurer_mindestens": 58.2
+    },
+    {
+      "klein_mit": "Claude Haiku",
+      "gross_ohne": "Claude Sonnet",
+      "n": 500,
+      "klein": {
+        "punkte": 80.5,
+        "usd_je_frage_unten": 0.0089,
+        "usd_je_frage_oben": 0.0129,
+        "usd_median_unten": 0.0066,
+        "usd_je_1000_fragen_oben": 12.85,
+        "punkte_je_dollar_oben": 6260.1
+      },
+      "gross": {
+        "punkte": 57.7,
+        "usd_je_frage_unten": 0.2285,
+        "usd_je_frage_oben": 0.2285,
+        "usd_median_unten": 0.141,
+        "usd_je_1000_fragen_oben": 228.46,
+        "punkte_je_dollar_oben": 252.5
+      },
+      "gross_teurer_mindestens": 17.7
+    },
+    {
+      "klein_mit": "Claude Sonnet",
+      "gross_ohne": "Claude Fable",
+      "n": 490,
+      "klein": {
+        "punkte": 85.4,
+        "usd_je_frage_unten": 0.1049,
+        "usd_je_frage_oben": 0.1049,
+        "usd_median_unten": 0.0694,
+        "usd_je_1000_fragen_oben": 104.91,
+        "punkte_je_dollar_oben": 814.1
+      },
+      "gross": {
+        "punkte": 69.9,
+        "usd_je_frage_unten": 1.7087,
+        "usd_je_frage_oben": 1.7087,
+        "usd_median_unten": 0.8986,
+        "usd_je_1000_fragen_oben": 1708.67,
+        "punkte_je_dollar_oben": 40.9
+      },
+      "gross_teurer_mindestens": 16.3
+    }
+  ],
+  "gemeinsam": {
+    "n": 490,
+    "modelle": [
+      {
+        "modell": "Claude Haiku",
+        "ohne": {
+          "punkte": 49.8,
+          "usd_je_frage_unten": 0.026,
+          "usd_je_frage_oben": 0.0951,
+          "usd_median_unten": 0.0175,
+          "usd_je_1000_fragen_oben": 95.11,
+          "punkte_je_dollar_oben": 523.7,
+          "null_punkte": 232
+        },
+        "mit": {
+          "punkte": 80.7,
+          "usd_je_frage_unten": 0.0089,
+          "usd_je_frage_oben": 0.0127,
+          "usd_median_unten": 0.0066,
+          "usd_je_1000_fragen_oben": 12.65,
+          "punkte_je_dollar_oben": 6375.7,
+          "null_punkte": 81
+        }
+      },
+      {
+        "modell": "Claude Sonnet",
+        "ohne": {
+          "punkte": 58.0,
+          "usd_je_frage_unten": 0.2243,
+          "usd_je_frage_oben": 0.2243,
+          "usd_median_unten": 0.1393,
+          "usd_je_1000_fragen_oben": 224.33,
+          "punkte_je_dollar_oben": 258.7,
+          "null_punkte": 195
+        },
+        "mit": {
+          "punkte": 85.4,
+          "usd_je_frage_unten": 0.1049,
+          "usd_je_frage_oben": 0.1049,
+          "usd_median_unten": 0.0694,
+          "usd_je_1000_fragen_oben": 104.91,
+          "punkte_je_dollar_oben": 814.1,
+          "null_punkte": 62
+        }
+      },
+      {
+        "modell": "Claude Fable",
+        "ohne": {
+          "punkte": 69.9,
+          "usd_je_frage_unten": 1.7087,
+          "usd_je_frage_oben": 1.7087,
+          "usd_median_unten": 0.8986,
+          "usd_je_1000_fragen_oben": 1708.67,
+          "punkte_je_dollar_oben": 40.9,
+          "null_punkte": 138
+        },
+        "mit": {
+          "punkte": 90.9,
+          "usd_je_frage_unten": 0.6331,
+          "usd_je_frage_oben": 0.6331,
+          "usd_median_unten": 0.4009,
+          "usd_je_1000_fragen_oben": 633.1,
+          "punkte_je_dollar_oben": 143.6,
+          "null_punkte": 36
+        }
+      }
+    ]
+  }
+}

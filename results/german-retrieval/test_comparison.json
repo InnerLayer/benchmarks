@@ -1,0 +1,134 @@
+{
+  "gewicht": 0.1,
+  "gegen": 1.0,
+  "ergebnisse": [
+    {
+      "satz": "GermanGov",
+      "mass": "R@5",
+      "fragen": 356,
+      "neu": 0.9831,
+      "alt": 0.9157,
+      "differenz": 0.0674,
+      "p": 0.0001,
+      "ci95": [
+        0.0393,
+        0.0955
+      ],
+      "besser": 26,
+      "schlechter": 2,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "GermanGov",
+      "mass": "nDCG@10",
+      "fragen": 356,
+      "neu": 0.8418,
+      "alt": 0.7855,
+      "differenz": 0.0563,
+      "p": 0.0001,
+      "ci95": [
+        0.0344,
+        0.0795
+      ],
+      "besser": 93,
+      "schlechter": 41,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "GermanDPR",
+      "mass": "R@5",
+      "fragen": 1025,
+      "neu": 0.962,
+      "alt": 0.8585,
+      "differenz": 0.1034,
+      "p": 0.0001,
+      "ci95": [
+        0.0829,
+        0.1239
+      ],
+      "besser": 115,
+      "schlechter": 9,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "GermanDPR",
+      "mass": "nDCG@10",
+      "fragen": 1025,
+      "neu": 0.8199,
+      "alt": 0.6818,
+      "differenz": 0.1381,
+      "p": 0.0001,
+      "ci95": [
+        0.1228,
+        0.1538
+      ],
+      "besser": 444,
+      "schlechter": 88,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "EnterpriseRAG-5k",
+      "mass": "R@5",
+      "fragen": 470,
+      "neu": 0.8537,
+      "alt": 0.8996,
+      "differenz": -0.0459,
+      "p": 0.0001,
+      "ci95": [
+        -0.0677,
+        -0.026
+      ],
+      "besser": 6,
+      "schlechter": 37,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "EnterpriseRAG-5k",
+      "mass": "nDCG@10",
+      "fragen": 470,
+      "neu": 0.8233,
+      "alt": 0.8787,
+      "differenz": -0.0554,
+      "p": 0.0001,
+      "ci95": [
+        -0.0723,
+        -0.0391
+      ],
+      "besser": 23,
+      "schlechter": 106,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "MIRACL-de",
+      "mass": "R@5",
+      "fragen": 305,
+      "neu": 0.49,
+      "alt": 0.3619,
+      "differenz": 0.1281,
+      "p": 0.0001,
+      "ci95": [
+        0.0886,
+        0.1679
+      ],
+      "besser": 101,
+      "schlechter": 34,
+      "p_holm": 0.0004
+    },
+    {
+      "satz": "MIRACL-de",
+      "mass": "nDCG@10",
+      "fragen": 305,
+      "neu": 0.5127,
+      "alt": 0.3889,
+      "differenz": 0.1238,
+      "p": 0.0001,
+      "ci95": [
+        0.0937,
+        0.1541
+      ],
+      "besser": 175,
+      "schlechter": 68,
+      "p_holm": 0.0004
+    }
+  ]
+}

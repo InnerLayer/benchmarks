@@ -1,0 +1,106 @@
+{
+  "quelle": "https://github.com/embeddings-benchmark/results (abgerufen 2026-11-20)",
+  "hinweis": "Passagenebene laut MTEB; unsere Werte sind Dokumentebene (MaxP). Bei GermanDPR, GermanGov und MIRACL-de ist fast jedes Dokument eine Passage.",
+  "werte": [
+    {
+      "aufgabe": "MIRACLRetrievalHardNegatives",
+      "modell": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "split": "dev",
+      "nDCG@10": 0.5759,
+      "R@5": 0.5675,
+      "mteb_version": "1.12.75",
+      "datei": "results/BAAI__bge-m3/5617a9f61b028005a4858fdac845db406aefb181/MIRACLRetrievalHardNegatives.json"
+    },
+    {
+      "aufgabe": "GerDaLIRSmall",
+      "modell": "intfloat/multilingual-e5-large",
+      "revision": "4dc6d853a804b9c8886ede6dda8a073b7dc08a81",
+      "split": "test",
+      "nDCG@10": 0.1572,
+      "R@5": 0.1804,
+      "mteb_version": "1.12.75",
+      "datei": "results/intfloat__multilingual-e5-large/4dc6d853a804b9c8886ede6dda8a073b7dc08a81/GerDaLIRSmall.json"
+    },
+    {
+      "aufgabe": "GermanGovServiceRetrieval",
+      "modell": "intfloat/multilingual-e5-large",
+      "revision": "4dc6d853a804b9c8886ede6dda8a073b7dc08a81",
+      "split": "test",
+      "nDCG@10": 0.8706,
+      "R@5": 0.9831,
+      "mteb_version": "1.12.75",
+      "datei": "results/intfloat__multilingual-e5-large/4dc6d853a804b9c8886ede6dda8a073b7dc08a81/GermanGovServiceRetrieval.json"
+    },
+    {
+      "aufgabe": "GermanDPR",
+      "modell": "intfloat/multilingual-e5-large",
+      "revision": "ab10c1a7f42e74530fe7ae5be82e6d4f11a719eb",
+      "split": "test",
+      "nDCG@10": 0.8289,
+      "R@5": 0.9522,
+      "mteb_version": "1.29.10",
+      "datei": "results/intfloat__multilingual-e5-large/ab10c1a7f42e74530fe7ae5be82e6d4f11a719eb/GermanDPR.json"
+    },
+    {
+      "aufgabe": "GerDaLIRSmall",
+      "modell": "microsoft/harrier-oss-v1-0.6b",
+      "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+      "split": "test",
+      "nDCG@10": 0.3622,
+      "R@5": 0.413,
+      "mteb_version": "2.26.20",
+      "datei": "results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GerDaLIRSmall.json"
+    },
+    {
+      "aufgabe": "GermanDPR",
+      "modell": "microsoft/harrier-oss-v1-0.6b",
+      "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+      "split": "test",
+      "nDCG@10": 0.8085,
+      "R@5": 0.958,
+      "mteb_version": "2.26.11",
+      "datei": "results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/GermanDPR.json"
+    },
+    {
+      "aufgabe": "MIRACLRetrievalHardNegatives",
+      "modell": "microsoft/harrier-oss-v1-0.6b",
+      "revision": "f9b9dc8d367d443f2479d27aa5d8d2850c0774ee",
+      "split": "dev",
+      "nDCG@10": 0.5645,
+      "R@5": 0.5508,
+      "mteb_version": "2.3.0",
+      "datei": "results/microsoft__harrier-oss-v1-0.6b/f9b9dc8d367d443f2479d27aa5d8d2850c0774ee/MIRACLRetrievalHardNegatives.json"
+    },
+    {
+      "aufgabe": "GerDaLIRSmall",
+      "modell": "mteb/baseline-bm25s",
+      "revision": "0_1_10",
+      "split": "test",
+      "nDCG@10": 0.5944,
+      "R@5": 0.6513,
+      "mteb_version": "2.10.8",
+      "datei": "results/mteb__baseline-bm25s/0_1_10/GerDaLIRSmall.json"
+    },
+    {
+      "aufgabe": "GermanDPR",
+      "modell": "mteb/baseline-bm25s",
+      "revision": "0_1_10",
+      "split": "test",
+      "nDCG@10": 0.4545,
+      "R@5": 0.5932,
+      "mteb_version": "2.10.8",
+      "datei": "results/mteb__baseline-bm25s/0_1_10/GermanDPR.json"
+    },
+    {
+      "aufgabe": "MIRACLRetrievalHardNegatives",
+      "modell": "mteb/baseline-bm25s",
+      "revision": "0_3_0",
+      "split": "dev",
+      "nDCG@10": 0.175,
+      "R@5": 0.1796,
+      "mteb_version": "2.20.5",
+      "datei": "results/mteb__baseline-bm25s/0_3_0/MIRACLRetrievalHardNegatives.json"
+    }
+  ]
+}
