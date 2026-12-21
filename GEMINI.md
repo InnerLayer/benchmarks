@@ -4,4 +4,4 @@ All coding agents must write new and changed code without comments, docstrings o
 
 ## InnerLayer project workflow
 
-Before starting work, review the linked GitHub issue in [InnerLayer | Team & Entwicklung](https://github.com/orgs/InnerLayer/projects/2). After work, record the outcome, tests and any blockers in that issue. Keep confidential information out of public issues.
+Before starting work, review the linked GitHub issue for the task. After work, record the outcome, tests and any blockers in that issue. Keep confidential information out of public issues.

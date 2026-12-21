@@ -1,7 +1,5 @@
 # InnerLayer Benchmarks
 
-**[InnerLayer | Team & Entwicklung](https://github.com/orgs/InnerLayer/projects/2)**
-
 **Bis zu +32 Punkte bessere Antworten, bis zu 67 % weniger Tool-Aufrufe, bis zu 2,7-mal schneller und über 70 % weniger Tokens.**
 
 InnerLayer ist die lokale Wissensschicht für Unternehmen. Dieses Repository dokumentiert die Messungen auf dem öffentlichen **EnterpriseRAG-Bench** (Onyx: 511.962 Dokumente aus 9 Unternehmensquellen wie Slack, Gmail, Drive, Jira, Confluence, GitHub und 500 Fragen) sowie auf deutschen Retrieval-Benchmarks.
